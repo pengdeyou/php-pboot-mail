@@ -1,0 +1,25 @@
+{
+    "name": "phpboot/mail",
+    "description": "PHP 家族的 邮件发送统一抽象：校验/模板/转义/幂等/频率限制/批量汇总（对齐家族 MAIL-BEHAVIOR 规范 I01~I20）",
+    "type": "library",
+    "license": "Apache-2.0",
+    "require": {
+        "php": ">=8.1"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "PbootMail\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "PbootMail\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
